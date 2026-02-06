@@ -1,4 +1,4 @@
-# PanChen(hooke)
+# PanChen
 
 China
 
